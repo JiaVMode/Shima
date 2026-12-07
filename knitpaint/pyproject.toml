@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shima-knitpaint-mcp"
+version = "0.3.0"
+description = "Local CLI and MCP workflows for the verified KnitPaint R-18.A installation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3.0,<3", "Pillow>=11,<13"]
+classifiers = ["Operating System :: Microsoft :: Windows", "Programming Language :: Python :: 3"]
+
+[project.scripts]
+shima-cli = "shima_cli:main"
+shima-mcp = "shima_server:mcp.run"
+
+[tool.setuptools]
+py-modules = ["shima_api", "shima_bridge", "shima_cli", "shima_files", "shima_lock", "shima_server", "shima_workflows", "shima_editing"]
+
+[project.urls]
+Repository = "https://github.com/JiaVMode/Shima"
+Issues = "https://github.com/JiaVMode/Shima/issues"
+Documentation = "https://github.com/JiaVMode/Shima/tree/main/knitpaint"

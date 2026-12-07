@@ -1,0 +1,47 @@
+{
+  "version": "0.3.0",
+  "date": "2026-12-07",
+  "verification_scope": "Six new file-level DAT editing/preview/comparison tools, container roundtrips, CLI and real stdio MCP. Native import of the new edited samples is NOT verified in this release.",
+  "added_tools": [
+    "compare_patterns",
+    "copy_pattern_region",
+    "draw_pattern_line",
+    "get_pattern_code",
+    "mirror_pattern",
+    "render_pattern_preview"
+  ],
+  "historical_baseline": {
+    "version": "0.2.0",
+    "native_group_compile_check": "Previously observed; not revalidated by 0.3.0",
+    "check_rows": 3286,
+    "full_3d": "not verified"
+  },
+  "limits": [
+    "Diagnostic preview colors are not the native KnitPaint palette or yarn colors",
+    "Storage x/y do not imply physical knitting direction; mirror does not remap directional knitting codes",
+    "New DAT files only; no automatic replacement of project layers or on-screen drawing-tool automation",
+    "Numeric edits do not establish knitting correctness or machine compatibility",
+    "Current native startup protection error blocks importing the new edited files",
+    "Existing 3D cold-start limitations remain; existing GUI operations require an interactive desktop"
+  ],
+  "release_status": "verified",
+  "source_workspace_tests": {
+    "run": 30,
+    "passed": 30,
+    "skipped": 0
+  },
+  "public_package_tests": {
+    "run": 30,
+    "passed": 29,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "optional_skip": "Private compressed sample directory not provided"
+  },
+  "mcp": {
+    "tools": 37,
+    "stdio": true,
+    "structured_output_schemas": true
+  },
+  "distribution": "Independent source integration only; no vendor executables, private samples, credentials, screenshots or workstation configuration"
+}

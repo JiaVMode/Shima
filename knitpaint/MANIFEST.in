@@ -1,0 +1,14 @@
+include *.py
+include *.md
+include *.json
+include *.toml
+include *.ps1
+include *.txt
+include MANIFEST.in
+include validation/release-summary.json
+global-exclude *.pyc
+prune samples
+prune work
+prune development
+prune .venv
+prune dist

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "shima-knitpaint": {
+      "command": "C:\\path\\to\\Shima\\knitpaint\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\path\\to\\Shima\\knitpaint\\shima_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

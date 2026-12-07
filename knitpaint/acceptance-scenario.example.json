@@ -1,0 +1,18 @@
+{
+  "output": "validation/local-acceptance.json",
+  "steps": [
+    {
+      "tool": "capabilities"
+    },
+    {
+      "tool": "get_status",
+      "expect": {
+        "running": true,
+        "desktop_accessible": true
+      }
+    },
+    {
+      "tool": "list_documents"
+    }
+  ]
+}
